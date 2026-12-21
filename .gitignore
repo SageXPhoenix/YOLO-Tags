@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Videos
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+# Datasets
+dataset/
+dataset_tags_*/
+frames/
+cropped*/
+labelStudioTags/
+
+# Training results
+runs/
+
+# Other model weights
+last.pt
+yolov8s.pt
